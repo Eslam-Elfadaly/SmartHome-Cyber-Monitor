@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { AlertCircle, RefreshCw, SearchX } from 'lucide-react'
+import { AlertCircle, SearchX } from 'lucide-react'
 import DeviceCard from '@/components/Devices/DeviceCard'
 import DeviceDialog from '@/components/Devices/DeviceDialog'
 import DeviceFilters from '@/components/Devices/DeviceFilters'
