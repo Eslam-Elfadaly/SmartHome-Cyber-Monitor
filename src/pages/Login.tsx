@@ -21,7 +21,7 @@ function Login() {
         {/* mobile: logo above the card */}
         <div className='lg:hidden flex items-center gap-3'>
           <LogoMark/>
-          <span className='text-xl font-extrabold'>HomeGuard</span>
+          <span className='text-xl font-extrabold'>AICIS</span>
         </div>
         <LoginForm/>
       </main>

@@ -16,7 +16,7 @@ function LoginHero() {
 
       <div className='flex items-center gap-3'>
         <LogoMark/>
-        <span className='text-[22px] font-extrabold'>HomeGuard</span>
+        <span className='text-[22px] font-extrabold'>AICIS</span>
       </div>
 
       <div>

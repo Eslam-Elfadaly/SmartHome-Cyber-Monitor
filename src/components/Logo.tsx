@@ -16,8 +16,8 @@ function Logo() {
     <div className='flex items-center gap-3 px-2'>
       <LogoMark/>
       <div>
-        <p className='text-[17px] font-extrabold leading-tight'>HomeGuard</p>
-        <p className='text-xs text-sidebar-foreground/60'>Smart-home monitor</p>
+        <p className='text-[17px] font-extrabold leading-tight'>AICIS</p>
+        {/* <p className='text-xs text-sidebar-foreground/60'>Smart-home monitor</p> */}
       </div>
     </div>
   )
